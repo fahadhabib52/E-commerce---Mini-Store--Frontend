@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -19,3 +20,7 @@ If you are developing a production application, we recommend using TypeScript wi
 # ecommerce-mini-store-reactjs-frontend
 A modern and responsive E-Commerce Mini Store frontend built with React.js. Features a clean UI, product listing, shopping cart, user authentication, and a seamless shopping experience using reusable components and modern React practices.
 >>>>>>> d68081a0227cdeb639197c234dfdb35205685783
+=======
+# E-commerce---Mini-Store--Frontend
+E-Commerce Mini Store is a frontend-based online shopping website developed using React.js. It provides a simple and responsive shopping experience
+>>>>>>> 0ba44f18da474fb9126308969fe735aaafba506e
