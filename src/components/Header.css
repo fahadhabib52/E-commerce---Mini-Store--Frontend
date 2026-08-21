@@ -1,0 +1,71 @@
+/* Color Theme */
+:root {
+  --primary: #023678;
+  --secondary: #55E2E9;
+  --accent: #006ca5;
+  --highlight: #E1AD01;
+}
+
+/* Topbar */
+.topbar {
+  background: var(--primary);
+  color: white;
+  font-size: 14px;
+}
+
+.topbar .icon {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.topbar .icon:hover {
+  color: var(--secondary);
+  transform: scale(1.2);
+}
+
+/* Navbar */
+.custom-navbar {
+  background: var(--accent);
+}
+
+.nav-link {
+  color: white !important;
+  margin: 0 10px;
+  position: relative;
+  transition: 0.3s;
+}
+
+/* underline animation */
+.nav-link::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background: var(--highlight);
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transition: 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: var(--secondary) !important;
+}
+
+/* Icons */
+.nav-icon {
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-icon:hover {
+  color: var(--highlight);
+  transform: scale(1.2);
+}
+
+

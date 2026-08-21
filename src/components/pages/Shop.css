@@ -1,0 +1,19 @@
+.body{
+    background-color: lightblue;
+}
+.product-img{
+    
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+}
+
+.product-title{
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    line-height: 1.6;
+    max-height: calc(1.6em * 2);
+}
